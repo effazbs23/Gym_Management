@@ -1,0 +1,10 @@
+<odoo>
+    <record id="gym_subscription_view_list" model="ir.ui.view">
+        <field name="name">gym.subscription.list</field>
+        <field name="model">gym.subscription</field>
+        <field name="arch" type="xml">
+            <list string="Subscriptions">
+            </list>
+        </field>
+    </record>
+</odoo>
